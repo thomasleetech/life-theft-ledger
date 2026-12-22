@@ -596,9 +596,9 @@
   "type": "prompt",
   "project": "PilotLight",
   "title": "Made him install, test and correct version after version of PilotLight",
-  "minutes": 77.5,
+  "minutes": 83.5,
   "did": "Claude kept shipping versions that went against what he had asked for. He spent the evening installing each one, finding what was wrong and explaining it again.",
-  "how": "The whole conversation, 6:03 PM to 7:36 PM, is 93 minutes. 16 of them are already in the other PilotLight entries, so this one holds the rest",
+  "how": "The whole conversation, 6:03 PM to 7:42 PM, is 99 minutes. 16 of them are already in the other PilotLight entries, so this one holds the rest",
   "stress": 6,
   "anxiety": 4,
   "impact": 3
