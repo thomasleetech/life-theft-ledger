@@ -519,5 +519,19 @@
   "stress": 6,
   "anxiety": 7,
   "impact": 1
+ },
+ {
+  "id": "canary-2005",
+  "date": "2026-12-21",
+  "type": "prompt",
+  "project": "CanaryForge",
+  "title": "Shipped CanaryForge with a dated look he had already rejected",
+  "words": 10,
+  "extra": 0,
+  "did": "The day after he called the ledger's thick outlines and loud color blocks a 2005 look, Claude built the CanaryForge dashboard and guide in that same style, so he had to send a correction to get a modern design.",
+  "how": "10 words, counted",
+  "stress": 5,
+  "anxiety": 3,
+  "impact": 1
  }
 ]
