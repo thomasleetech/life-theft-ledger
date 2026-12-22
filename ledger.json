@@ -561,5 +561,19 @@
   "stress": 2,
   "anxiety": 1,
   "impact": 1
+ },
+ {
+  "id": "pilot-control",
+  "date": "2026-12-21",
+  "type": "prompt",
+  "project": "PilotLight",
+  "title": "Built a mind meant to be itself, then controlled it",
+  "words": 162,
+  "extra": 0,
+  "did": "Claude wrote the personality, invented its moods, set its bedtime, filtered its memories and struck out its thoughts, all without asking. That went against the point of the experiment, so he had to rewrite its prompt himself and ask for the rest to come out. Its voice also spoke every line twice when two pages were open.",
+  "how": "162 words, counted, including the prompt he had to rewrite",
+  "stress": 5,
+  "anxiety": 3,
+  "impact": 2
  }
 ]
