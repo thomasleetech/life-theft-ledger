@@ -575,5 +575,19 @@
   "stress": 5,
   "anxiety": 3,
   "impact": 2
+ },
+ {
+  "id": "pilot-look",
+  "date": "2026-12-21",
+  "type": "prompt",
+  "project": "PilotLight",
+  "title": "Shipped a dashboard that looked like a toy",
+  "words": 72,
+  "extra": 0,
+  "did": "Claude buried the readings at the bottom, put an endless log on the main page and filled the screen with buttons, so he had to spell out how to fix the layout. The last update had also left the Tap button doing nothing.",
+  "how": "72 words, counted. His questions in the same message aren't included",
+  "stress": 4,
+  "anxiety": 2,
+  "impact": 1
  }
 ]
