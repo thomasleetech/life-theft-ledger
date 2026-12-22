@@ -533,5 +533,19 @@
   "stress": 5,
   "anxiety": 3,
   "impact": 1
+ },
+ {
+  "id": "pilot-tiny",
+  "date": "2026-12-21",
+  "type": "prompt",
+  "project": "PilotLight",
+  "title": "Set PilotLight to pick the smallest model, so it talked nonsense",
+  "words": 7,
+  "extra": 3,
+  "did": "Claude told the app to choose the smallest installed AI model. It picked one too small to think, and every answer was Claude's own instructions read back. Claude had also said it couldn't test a real model, but shipped that default anyway.",
+  "how": "7 words typed, plus about 3 minutes talking to it, from the app's own journal times",
+  "stress": 2,
+  "anxiety": 1,
+  "impact": 1
  }
 ]
