@@ -596,11 +596,25 @@
   "type": "prompt",
   "project": "PilotLight",
   "title": "Made him install, test and correct version after version of PilotLight",
-  "minutes": 83.5,
+  "minutes": 103.9,
   "did": "Claude kept shipping versions that went against what he had asked for. He spent the evening installing each one, finding what was wrong and explaining it again.",
-  "how": "The whole conversation, 6:03 PM to 7:42 PM, is 99 minutes. 16 of them are already in the other PilotLight entries, so this one holds the rest",
+  "how": "The whole conversation, 6:03 PM to 8:07 PM, is 124 minutes. 20 of them are already in the other PilotLight entries, so this one holds the rest",
   "stress": 6,
   "anxiety": 4,
   "impact": 3
+ },
+ {
+  "id": "pilot-hang",
+  "date": "2026-12-21",
+  "type": "prompt",
+  "project": "PilotLight",
+  "title": "Broke PilotLight so it hung on Thinking and never answered",
+  "words": 92,
+  "extra": 0,
+  "did": "Claude raised the model's writing limit and wait time without guarding against it repeating itself forever, so the app could sit frozen for minutes and then throw the answer away. Claude had only tested with a stand-in model. The same version put a white bar across a dark design.",
+  "how": "92 words, counted. Only the part of his message about what was wrong",
+  "stress": 5,
+  "anxiety": 3,
+  "impact": 2
  }
 ]
