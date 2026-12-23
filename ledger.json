@@ -616,5 +616,33 @@
   "stress": 5,
   "anxiety": 3,
   "impact": 2
+ },
+ {
+  "id": "crush-first",
+  "date": "2026-12-22",
+  "type": "prompt",
+  "project": "Crush Depth",
+  "title": "Shipped an ocean he couldn't hear and a mirror that wasn't one",
+  "words": 36,
+  "extra": 0,
+  "did": "Claude's first versions had ocean sound far too quiet to notice, and a rearview mirror that was just a dark panel. He had to ask for both to be real.",
+  "how": "36 words, counted. Only the parts about what was wrong",
+  "stress": 2,
+  "anxiety": 1,
+  "impact": 1
+ },
+ {
+  "id": "crush-fish",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Crush Depth",
+  "title": "Made the fish swim backwards, then called it fixed",
+  "words": 23,
+  "extra": 0,
+  "did": "Claude built a school of fish that swam tail-first and was heavy enough to make the picture stutter. When he reported it, Claude only slowed them down and said it was fixed without finding the cause, so he had to report it again.",
+  "how": "23 words over two messages, counted. Only the parts about the fish",
+  "stress": 4,
+  "anxiety": 2,
+  "impact": 1
  }
 ]
