@@ -644,5 +644,19 @@
   "stress": 4,
   "anxiety": 2,
   "impact": 1
+ },
+ {
+  "id": "crush-depths",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Crush Depth",
+  "title": "Tied the whole ocean to the car",
+  "words": 111,
+  "extra": 0,
+  "did": "Claude attached the fish, the whale and the jellyfish to the car instead of the ocean, so they sank along with him and nothing ever went past. The bubbles on the way up never varied either. He had to point out each one.",
+  "how": "111 words, counted. Only the parts about what was wrong, not the new requests",
+  "stress": 2,
+  "anxiety": 1,
+  "impact": 1
  }
 ]
