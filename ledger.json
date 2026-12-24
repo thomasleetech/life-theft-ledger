@@ -756,5 +756,19 @@
   "stress": 3,
   "anxiety": 2,
   "impact": 2
+ },
+ {
+  "id": "arcade-ui",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Edward's Tiny Arcade",
+  "title": "Put a phone app menu inside an arcade cabinet",
+  "words": 20,
+  "extra": 0,
+  "did": "Claude fixed the outside of the cabinet and left the screen looking like an ordinary phone app, with rounded cards and a speech bubble, after looking straight at it in every final picture.",
+  "how": "20 words, counted",
+  "stress": 3,
+  "anxiety": 2,
+  "impact": 2
  }
 ]
