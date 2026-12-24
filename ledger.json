@@ -728,5 +728,19 @@
   "stress": 2,
   "anxiety": 1,
   "impact": 1
+ },
+ {
+  "id": "edward-setup",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Little Edward",
+  "title": "Made him do the setup by hand, and the result broke the puck again",
+  "words": 70,
+  "extra": 0,
+  "did": "Claude's setup meant typing WiFi into one page, saving a file, then loading it with a separate tool. Doing exactly that put the puck back to flashing and noise. Claude had also given every version of the download the same name, and had never tested joining home WiFi on a real board.",
+  "how": "70 words, counted. The time spent setting up and reflashing isn't included",
+  "stress": 4,
+  "anxiety": 2,
+  "impact": 2
  }
 ]
