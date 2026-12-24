@@ -714,5 +714,19 @@
   "stress": 5,
   "anxiety": 4,
   "impact": 3
+ },
+ {
+  "id": "edward-sausage",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Little Edward",
+  "title": "Cut the end off the punchline and shipped it far too loud",
+  "words": 21,
+  "extra": 0,
+  "did": "Claude trimmed a tenth of a second too early and clipped the last sound of the opening joke, then set the volume without allowing for how loud this board's speaker is, which was already written down from an earlier project.",
+  "how": "21 words, counted. Reflashing isn't included",
+  "stress": 2,
+  "anxiety": 1,
+  "impact": 1
  }
 ]
