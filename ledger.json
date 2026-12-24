@@ -658,5 +658,19 @@
   "stress": 2,
   "anxiety": 1,
   "impact": 1
+ },
+ {
+  "id": "giant-fade",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "300 Feet Tall",
+  "title": "Shipped a city that faded to white every few seconds",
+  "words": 20,
+  "extra": 0,
+  "did": "Claude's lighting code brightened the picture again every 20 seconds, so it washed out until nothing could be seen. Claude only tested a few seconds of play and never caught it.",
+  "how": "20 words, counted. The screenshot time isn't included",
+  "stress": 2,
+  "anxiety": 1,
+  "impact": 1
  }
 ]
