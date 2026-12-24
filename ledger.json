@@ -672,5 +672,19 @@
   "stress": 2,
   "anxiety": 1,
   "impact": 1
+ },
+ {
+  "id": "eddy-doctrine",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Edward's Tiny Arcade",
+  "title": "Built a Christmas print without his doctrine",
+  "words": 23,
+  "extra": 0,
+  "did": "Claude designed and handed over a cabinet to print without asking for his Print Doctrine, and only said so in the last line. The speaker slots would have left thin posts standing alone in mid-print, a fault the doctrine already bans. He had to stop, attach the doctrine himself and send it back to be redone the night before Christmas Eve.",
+  "how": "23 words, counted. Finding and attaching the two files isn't included",
+  "stress": 5,
+  "anxiety": 4,
+  "impact": 3
  }
 ]
