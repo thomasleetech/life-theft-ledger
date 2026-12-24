@@ -742,5 +742,19 @@
   "stress": 4,
   "anxiety": 2,
   "impact": 2
+ },
+ {
+  "id": "arcade-bezel",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Edward's Tiny Arcade",
+  "title": "Called an arcade cabinet finished with a bare phone leaning in it",
+  "words": 43,
+  "extra": 1,
+  "did": "Claude checked every step and view of the cabinet, said it all looked right, and never noticed the phone had no bezel, so it looked like a phone on a stand instead of an arcade screen.",
+  "how": "43 words, counted, plus about a minute for the screenshot",
+  "stress": 3,
+  "anxiety": 2,
+  "impact": 2
  }
 ]
