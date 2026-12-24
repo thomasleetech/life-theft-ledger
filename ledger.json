@@ -700,5 +700,19 @@
   "stress": 4,
   "anxiety": 3,
   "impact": 2
+ },
+ {
+  "id": "edward-black2",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Little Edward",
+  "title": "Sent a second firmware that still didn't work",
+  "words": 4,
+  "extra": 0,
+  "did": "Claude wrote its own screen start-up code for a board that already had proven code from his earlier projects, and only went and found that code after two failed flashes.",
+  "how": "4 words, counted. The time spent flashing twice isn't included",
+  "stress": 5,
+  "anxiety": 4,
+  "impact": 3
  }
 ]
