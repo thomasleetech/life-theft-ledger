@@ -686,5 +686,19 @@
   "stress": 5,
   "anxiety": 4,
   "impact": 3
+ },
+ {
+  "id": "edward-black",
+  "date": "2026-12-23",
+  "type": "prompt",
+  "project": "Little Edward",
+  "title": "Handed over a gift that came up as a black screen",
+  "words": 16,
+  "extra": 0,
+  "did": "Claude delivered firmware for a round ESP32 puck without a way to see what went wrong on it. On the real board it showed a black screen and clicked. An emulator had only covered the parts without the screen, sound and WiFi.",
+  "how": "16 words, counted. The time spent flashing isn't included",
+  "stress": 4,
+  "anxiety": 3,
+  "impact": 2
  }
 ]
