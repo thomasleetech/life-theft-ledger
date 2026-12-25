@@ -770,5 +770,47 @@
   "stress": 3,
   "anxiety": 2,
   "impact": 2
+ },
+ {
+  "id": "arcade-temp",
+  "date": "2026-12-24",
+  "type": "prompt",
+  "project": "Edward's Tiny Arcade",
+  "title": "Told him to set a bed temperature the slicer rejected",
+  "words": 26,
+  "extra": 0,
+  "did": "Claude's instructions called for a 55 °C bed setting. The slicer complained about temperature on Christmas Eve, he couldn't find the setting, and the default had been fine all along.",
+  "how": "26 words, counted",
+  "stress": 3,
+  "anxiety": 3,
+  "impact": 2
+ },
+ {
+  "id": "arcade-low",
+  "date": "2026-12-24",
+  "type": "prompt",
+  "project": "Edward's Tiny Arcade",
+  "title": "Set the phone too low in the cabinet",
+  "words": 13,
+  "extra": 0,
+  "did": "The phone sat too low in Claude's cabinet design, so he needed an extra set of lifter blocks after everything was printed.",
+  "how": "13 words, counted. Any time spent printing the lifters isn't included",
+  "stress": 2,
+  "anxiety": 2,
+  "impact": 2
+ },
+ {
+  "id": "arcade-laugh",
+  "date": "2026-12-24",
+  "type": "prompt",
+  "project": "Edward's Tiny Arcade",
+  "title": "Made a toilet flush that sounded like a creepy laugh",
+  "words": 15,
+  "extra": 0,
+  "did": "Claude ended the flush sound with seven falling tones that came out as a laugh, and never listened for how it would sound on a real phone.",
+  "how": "15 words, counted",
+  "stress": 2,
+  "anxiety": 1,
+  "impact": 1
  }
 ]
