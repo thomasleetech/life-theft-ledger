@@ -826,5 +826,19 @@
   "stress": 3,
   "anxiety": 1,
   "impact": 2
+ },
+ {
+  "id": "skyforge-scale",
+  "date": "2026-12-25",
+  "type": "prompt",
+  "project": "SkyForge VR",
+  "title": "Showed his hardware at the wrong size, in a video that looked frozen",
+  "words": 32,
+  "extra": 0,
+  "did": "Claude pasted the boards onto the clip as flat pictures at a made-up size instead of building them from his measurements. It also filmed a turn over open water where nothing seemed to move, watched the stills, and sent it as finished.",
+  "how": "32 words, counted. Time spent watching the clip and finding the inventory file isn't included",
+  "stress": 2,
+  "anxiety": 1,
+  "impact": 2
  }
 ]
