@@ -812,5 +812,19 @@
   "stress": 2,
   "anxiety": 1,
   "impact": 1
+ },
+ {
+  "id": "companions-boring",
+  "date": "2026-12-25",
+  "type": "prompt",
+  "project": "AI Companions",
+  "title": "Delivered a product doc that looked like a spreadsheet",
+  "words": 23,
+  "extra": 0,
+  "did": "Claude was asked for a doc that sells the product's features and handed over 40 rows of text with colored labels. It looked at the finished screenshots and sent it anyway, on Christmas night, knowing he had asked many times for striking design.",
+  "how": "23 words, counted. Time spent opening and reading it isn't included",
+  "stress": 3,
+  "anxiety": 1,
+  "impact": 2
  }
 ]
